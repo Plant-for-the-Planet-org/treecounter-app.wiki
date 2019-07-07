@@ -34,6 +34,6 @@
 
 - Merge the release branch into the master branch. This should be done anyway after the release is completed.
 
-### Source Maps for native clients
+### Source Maps
 - Run the script `./upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client.
 - Source maps for the web client will be uploaded automatically within the CircleCI build of the master branch.
