@@ -33,6 +33,7 @@
 ### Release of the web client
 
 - Merge the release branch into the master branch. This should be done anyway after the release is completed.
+- As Cloudflare is also caching the web client, the cache of Cloudflare has to be purged to distribute the new version to the users. 
 
 ### Source Maps
 - Run the script `./upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client.
