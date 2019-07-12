@@ -40,4 +40,4 @@
 - Source maps for the web client will be uploaded automatically within the CircleCI build of the master branch.
 
 ### License information
-- Whenever new libraries (node modules) are used, maybe the license file should get an update. Generate an temporary list of licenses with `node_modules/license-checker/bin/license-checker  --production  --json > license.json` and then copy the license from that file to https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/staging/app/components/AboutUs/LicenseInfo.json - currently only all licenses from modules loaded in `dependencies` of `package.json` are listed.
+- Whenever new libraries (node modules) are used, maybe the license file should get an update. Generate an temporary list of licenses with `node_modules/license-checker/bin/license-checker  --production  --json > license.json` and then copy the license from that file to https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/staging/app/components/AboutUs/LicenseInfo.json - currently only all licenses from modules loaded in the section `dependencies` of `package.json` are listed.
