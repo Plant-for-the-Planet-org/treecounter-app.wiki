@@ -4,9 +4,9 @@
 
 - create a new release branch with the name release_<next_version_number>
 - increase the version number to <next_version_number> 
-  - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/staging/package.json for the JavaScript-Code 
-  - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/staging/android/app/build.gradle for the Android app - also increase the versionCode to the next number
-  - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/staging/ios/TreecounterApp/Info.plist for the iOS app - you can also increase the bundle version to the next number
+  - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/package.json for the JavaScript-Code 
+  - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/android/app/build.gradle for the Android app - also increase the versionCode to the next number
+  - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/ios/TreecounterApp/Info.plist for the iOS app - you can also increase the bundle version to the next number
 - commit the increase of the version number with a suitable message
 
 ### Release the Android app
