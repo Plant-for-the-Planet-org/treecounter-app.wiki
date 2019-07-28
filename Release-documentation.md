@@ -2,7 +2,7 @@
 
 ### Create a release branch and increase the version number
 
-- create a new release branch with the name release_<next_version_number>
+- create a new release branch by using GitFlow with the name <next_version_number>
 - increase the version number to <next_version_number> 
   - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/package.json for the JavaScript-Code 
   - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/android/app/build.gradle for the Android app - also increase the versionCode to the next number
@@ -32,7 +32,7 @@
 
 ### Release of the web client
 
-- Merge the release branch into the master branch. This should be done anyway after the release is completed.
+- Merge the release branch into the master and default branch by using GitFlow. This should be done anyway after the release is completed.
 - As Cloudflare is also caching the web client, the cache of Cloudflare has to be purged to distribute the new version to the users. 
 
 ### Source Maps
