@@ -33,6 +33,7 @@
 ### Release of the web client
 
 - Merge the release branch into the master and default branch by using GitFlow. This should be done anyway after the release is completed.
+- Optionally merge the default branch `develop` also into `stage`, `test` and `devel` to update all backends. 
 - As Cloudflare is also caching the web client, the cache of Cloudflare has to be purged to distribute the new version to the users. 
 
 ### Source Maps
