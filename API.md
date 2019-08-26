@@ -1,6 +1,7 @@
 ### API & Routes
 
-* API documentation for the backend at https://www.trilliontreecampaign.org/api/doc/ 
-* Internal routes of the app [[images/api.png]]
+* Backend API documentation interactive (but not working with authentication via JWT at https://www.trilliontreecampaign.org/api/doc/
+* Backend API and APP internal routes at [[images/routes_production.png]]
+
 
 
