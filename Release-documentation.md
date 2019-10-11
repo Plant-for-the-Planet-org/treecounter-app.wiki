@@ -9,6 +9,12 @@
   - in https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/ios/TreecounterApp/Info.plist for the iOS app - you can also increase the bundle version to the next number
 - commit the increase of the version number with a suitable message
 
+### License information
+- Whenever new libraries (node modules) are used, maybe the license file should get an update. Generate an temporary list of licenses with `node_modules/license-checker/bin/license-checker  --production  --json > license.json` and then copy the license from that file to https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/app/components/AboutUs/LicenseInfo.json - currently only all licenses from modules loaded in the section `dependencies` of `package.json` are listed.
+
+### Routing information
+- Whenever the routing information for the API changes the files https://github.com/Plant-for-the-Planet-org/treecounter-platform/blob/develop/web/js/fos_js_routes.json in the treecounter-platform backend repository and the file https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/app/server/routes/fos_js_routes.json in the treecounter-app repository have to be synchronized.
+
 ### Release the Android app
 
 - use Android Studio with the menu `Build->Generate Signed Bundle/APK` to generate signed APKs 
@@ -37,8 +43,5 @@
 - As Cloudflare is also caching the web client, the cache of Cloudflare has to be purged to distribute the new version to the users. 
 
 ### Source Maps
-- Run the script `./upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client.
+- Run the script `./upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client within the time the apps got processed in the App Stores.
 - Source maps for the web client will be uploaded automatically within the CircleCI build of the master branch.
-
-### License information
-- Whenever new libraries (node modules) are used, maybe the license file should get an update. Generate an temporary list of licenses with `node_modules/license-checker/bin/license-checker  --production  --json > license.json` and then copy the license from that file to https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/app/components/AboutUs/LicenseInfo.json - currently only all licenses from modules loaded in the section `dependencies` of `package.json` are listed.
