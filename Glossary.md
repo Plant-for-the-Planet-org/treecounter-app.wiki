@@ -15,7 +15,7 @@ tree planting organisation, which you can donate to in order to let them plant t
 * allow you to follow to get notifications about this TPO
 
 ### (Plant) Project
-a TPO can have one or several project defined to allow users to donate trees with a certain price per tree
+a TPO can have one or several projects defined to allow users to donate trees with a certain price per tree
 
 ### Individual tree counter
 * shows your own target
@@ -44,7 +44,7 @@ you can select another tree counter in your user profile to dedicate trees to ->
 defining a number of trees you want to archive in your own tree counter
 
 ## Redemption
-enter voucher you e.g. bought with chocolate and you get trees for them -> will be added to your own or your dedicated treee 
+enter voucher you e.g. bought with chocolate and you get trees for them -> will be added to your own or your dedicated tree counter 
 
 ## Challenge
 challenge other to plant trees until a certain date -> this is a private tool between two parties and probably not visible to others
