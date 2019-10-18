@@ -52,7 +52,7 @@ challenge other to plant trees until a certain date -> this is a private tool be
 ## Competition
 public competition to plant a certain amount of trees where you can participate or support others with donations
 
-## Pledges
+## Pledge (Events)
 allow users to quickly pledge to donate to a tree counter and do the real donation later on
 
 ## Other wordings used within the source code, but not in the UI
