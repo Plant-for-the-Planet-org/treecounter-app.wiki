@@ -14,7 +14,7 @@ tree planting organisation, which you can donate to in order to let them plant t
 * list all projects of this TPO you can donate to
 * allow you to follow to get notifications about this TPO
 
-### (Plant) Project
+### (Tree planting) Project
 a TPO can have one or several projects defined to allow users to donate trees with a certain price per tree
 
 ### Individual tree counter
@@ -34,7 +34,7 @@ pay an amount of money to an individual tree counter -> it counts to ???
 ### Gift
 pay an amount of money to another tree counter (individual or TPO) -> it counts to the tree counter of yourself & the tree counter receiving the gift (is existing), but only counts once on the global tree counter
 
-## Register trees
+## Register trees (Planting)
 just directly enter trees you planted yourself to be count in your tree counter (no money involved)
 
 ## Dedicated tree counter
