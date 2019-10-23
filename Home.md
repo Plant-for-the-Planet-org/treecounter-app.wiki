@@ -5,4 +5,5 @@ Here you find important information about the project:
 - [[Release documentation]]
 - [[Translation workflow]]
 - [[API]]
+- [[Client architecture]]
 - [[Glossary]]
