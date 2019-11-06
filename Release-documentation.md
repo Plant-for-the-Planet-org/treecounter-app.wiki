@@ -40,7 +40,7 @@
 
 - Merge the release branch into the master and default branch by using GitFlow. This should be done anyway after the release is completed.
 - Optionally merge the default branch `develop` also into `stage`, `test` and `devel` to update all backends. 
-- As Cloudflare is also caching the web client, the cache of Cloudflare has to be purged to distribute the new version to the users. 
+- As Cloudflare is caching the web client, the cache of Cloudflare should be purged for that parts of the app which are not versioned
 
 ### Source Maps
 - Run the script `./upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client within the time the apps got processed in the App Stores.
