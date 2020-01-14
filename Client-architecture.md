@@ -21,3 +21,4 @@ The following topics should be explained to help developers better understand th
   - date formatting
   - number formatting
   - other data (countries, images, ...)
+- How to use styles?
