@@ -37,7 +37,7 @@
 - Use menu `Product->Archive` to create a new archive for releasing the app
   - use the Organizer to distribute the app (method `iOS App Store`) to App Store Connect
   - wait for the build to be processed by Apple
-- for TestFlight the processed build has to be activated by added a _declaration_ (TODO: how is the name?)
+- for TestFlight the processed build has to be activated by added an _Export Compliance_
 - for distribution a new version with <next_version_number> has to be created
   - choose the processed build for this version
   - add a release note
