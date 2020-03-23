@@ -34,7 +34,7 @@
 
 ### Release the iOS app
 
-- Use menu `Product->Archive` to create a new archive for releasing the app
+- Use menu `Product->Archive` in the `TreecounterApp(.env.production)` scheme with the `Generic iOS Device` device to create a new archive for releasing the app
   - use the Organizer to distribute the app (method `iOS App Store`) to App Store Connect
   - wait for the build to be processed by Apple
 - for TestFlight the processed build has to be activated by added an _Export Compliance_
