@@ -24,11 +24,9 @@
 
 ### Release the Android app
 
-- use Android Studio with the menu `Build->Generate Signed Bundle/APK` to generate signed APKs 
-  - this results into five APK files for different architectures
-  - we omit the universal APK and only upload the other four APK into Google Play Store Console as the universal binary would be marked as redundant by Google
-- create a new Alpha, Beta or Production release in the Google Play Store console
-  - upload the four APK mentioned above
+- use Android Studio with the menu `Build->Generate Signed Bundle/APK` to generate a signed AAB 
+  - create a new Alpha, Beta or Production release in the Google Play Store console
+  - upload the AAB into Google Play Store Console
   - add a release note
   - publish the release
 
