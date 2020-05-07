@@ -10,8 +10,7 @@
 - commit the increase of the version number with a suitable message
 
 ### License information
-- ATTENTION: Currently the license page is broken and we link to https://github.com/Plant-for-the-Planet-org/treecounter-app/network/dependencies instead.
-- Whenever new libraries (node modules) are used, maybe the license file should get an update. Generate an temporary list of licenses with `node_modules/license-checker/bin/license-checker  --production  --json > license.json` and then copy the license from that file to https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/app/components/AboutUs/LicenseInfo.json - currently only all licenses from modules loaded in the section `dependencies` of `package.json` are listed.
+- Whenever new libraries (node modules) are used, maybe the license file should get an update. Generate an temporary list of licenses with `./node_modules/license-checker/bin/license-checker --production --relativeLicensePath --direct --json > license.json` and then copy the license from that file to https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/app/components/AboutUs/LicenseInfo.json - currently only all licenses from modules loaded in the section `dependencies` of `package.json` are listed.
 
 ### Routing information (_work in progress_)
 - Whenever the routing information for the API changes the files https://github.com/Plant-for-the-Planet-org/treecounter-platform/blob/develop/web/js/fos_js_routes.json in the treecounter-platform backend repository and the file https://github.com/Plant-for-the-Planet-org/treecounter-app/blob/develop/app/server/routes/fos_js_routes.json in the treecounter-app repository have to be synchronized.
