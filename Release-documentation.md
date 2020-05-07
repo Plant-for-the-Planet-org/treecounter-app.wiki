@@ -47,5 +47,5 @@
 - As Cloudflare is caching the web client, the cache of Cloudflare should be purged for that parts of the app which are not versioned
 
 ### Source Maps
-- Run the script `./upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client within the time the apps got processed in the App Stores.
+- Run the script `./release/upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client within the time the apps got processed in the App Stores.
 - Source maps for the web client will be uploaded automatically within the CircleCI build of the master branch.
