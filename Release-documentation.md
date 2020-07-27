@@ -38,14 +38,16 @@
 - for distribution a new version with <next_version_number> has to be created
   - choose the processed build for this version
   - add a release note
-  - push the release into the review process with automatic release
+  - push the release into the review process with manual release
+  - after the review process succeeds release the app
 
 ### Release of the web client
 
 - Merge the release branch into the master and default branch by using GitFlow. This should be done anyway after the release is completed.
-- Optionally merge the default branch `develop` also into `staging` to update all backends. 
-- As Cloudflare is caching the web client, the cache of Cloudflare should be purged for that parts of the app which are not versioned
+- Optionally merge the default branch `develop` also into `fixtures` to update all backends. 
+- As Cloudflare is caching the web client, the cache of Cloudflare should be purged for that parts of the app which are not versioned.
 
 ### Source Maps
 - Run the script `./release/upload-native-source-maps.sh` (in the app repository) to upload source maps to Bugsnag for the native client within the time the apps got processed in the App Stores.
+- Optionally download the dSYMs for the iOS from App Store Connect for the latest build and upload it to Bugsnag as described in the script `./release/upload-native-source-maps.sh`
 - Source maps for the web client will be uploaded automatically within the CircleCI build of the master branch.
